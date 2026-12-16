@@ -1,0 +1,8 @@
+﻿Date: 2026-12-16 16:29:59 +07:00
+OS: Microsoft Windows 11 Home Single Language
+CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+RAM: 15.77 GB
+JVM_Flags: -Xms256m -Xmx256m
+openjdk version "21.0.12" 2026-07-21 LTS
+OpenJDK Runtime Environment Temurin-21.0.12+8 (build 21.0.12+8-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.12+8 (build 21.0.12+8-LTS, mixed mode, sharing)
